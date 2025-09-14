@@ -1,0 +1,18 @@
+Variable,Levene p,Shapiro p (Control),Shapiro p (Cancer),Welch t-test p,Mann–Whitney U p,Cliff's δ,Effect size
+ivsd,0.0,0.0,0.0,0.0,0.0,0.295,small
+lvidd,0.7636,0.0,0.0112,0.0,0.0,0.24,small
+lvpwd,0.0,0.0,0.0,0.0,0.0,0.31,small
+lvids,0.0,0.0,0.0002,0.3302,0.3837,0.03,negligible
+lvedv,0.0,0.0,0.1791,0.7992,0.7195,-0.013,negligible
+lvesv,0.0,0.0,0.0,0.0,0.0,0.394,medium
+lvef,0.4158,0.0,0.0897,0.0,0.0,-0.307,small
+lvgls,0.0,0.0,0.0001,0.0,0.0,0.631,large
+tapse,0.0,0.0,0.0,0.0,0.0,0.17,small
+dti,0.3833,0.0,0.0,0.0,0.0,-0.573,large
+rv2d_fac,0.0916,0.0,0.0,0.0,0.0,-0.489,large
+rvgls,0.0,0.0,0.0,0.0,0.0,0.673,large
+rv_basal_dia,0.0,0.0,0.0,0.0,0.0,0.206,small
+rv_mid_dia,0.0,0.0,0.0,0.0,0.0,0.181,small
+rv_long_dia,0.0,0.0,0.0,0.0,0.0,0.261,small
+la,0.0,0.0,0.0,0.0,0.0,-0.254,small
+ra,0.0042,0.0,0.0,0.0,0.0,-0.296,small
