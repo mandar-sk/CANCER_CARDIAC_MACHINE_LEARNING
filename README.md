@@ -43,22 +43,26 @@ The analysis confirmed that significant subclinical cardiac dysfunction is prese
 * Statistically significant differences were found in **15 out of 17** echocardiographic parameters between the cancer and control groups.
 * Parameters like **LVGLS, RVGLS, DTI, and RV2D FAC** showed large effect sizes, indicating substantial differences in cardiac function, particularly in myocardial strain.
 
-*[Insert Figure 1: Effect Sizes (Cliff's δ) for Echocardiographic Parameters (Complete Dataset)]*
-
-### Machine Learning Performance
-* The final GBM model achieved near-perfect classification performance on the unseen validation data:
-    * **Accuracy:** 99.5%
-    * **ROC-AUC:** 1.000
-    * **Misclassification:** Only one cancer patient was misclassified as control, with zero false positives.
-
-*[Insert Figure 2: Confusion Matrix for Cancer vs Control Classification]*
+<p align="center">
+  <img src="https://github.com/mandar-sk/CANCER_CARDIAC_MACHINE_LEARNING/blob/main/images/Effect_Sizes_(Cliff's%20%CE%B4).png?raw=true" alt="Effect Sizes (Cliff's δ) for Echocardiographic Parameters" width="800">
+</p>
 
 ### Feature Importance
-* Model interpretation revealed that **Left Ventricular Global Longitudinal Strain (LVGLS)** was the single most important predictor of cancer status.
+* Model interpretation revealed that **Left Ventricular Global Longitudinal Strain (LVGLS)** was the most important predictor of cancer status.
 * LVEF and RVGLS were also highly influential, confirming that both left and right ventricular systolic function are critical in distinguishing the two groups.
 
-*[Insert Figure 3: Top 10 Most Important Echocardiographic Features (GBM)]*
+<p align="center">
+  <img src="https://github.com/mandar-sk/CANCER_CARDIAC_MACHINE_LEARNING/blob/main/images/Top_10_Features.png?raw=true" alt="Top 10 Most Important Echocardiographic Features" width="800">
+</p>
 
+### Correlation with Cancer Status
+To validate the relationship between key echocardiographic features and cancer status, a Pearson correlation analysis was performed.
+* **RVGLS (r=0.60)** and **LVGLS (r=0.56)** showed the strongest positive correlation with cancer, reinforcing that impaired strain is a critical indicator of dysfunction in this group.
+* Features related to right heart function, such as **DTI (r=-0.51)** and **RV2D FAC (r=-0.44)**, exhibited strong negative correlations, indicating poorer RV performance in the cancer group.
+
+<p align="center">
+  <img src="https://github.com/mandar-sk/CANCER_CARDIAC_MACHINE_LEARNING/blob/main/images/Correlation_cardiac_features_to_cancer.png?raw=true" alt="Correlation of Top 10 Echocardiographic Features with Cancer Status" width="800">
+</p>
 
 ### Prerequisites
 * Python 3.8+
